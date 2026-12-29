@@ -1,35 +1,38 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" alt="Sivadhas S — backend developer. Java and Spring for the hard problems, JavaScript when I want to ship something fun. Now building Daycap." width="100%">
+</picture>
 
-# Sivadhas S
+## Latest release
 
-**Backend developer — Java and Spring for the hard problems, JavaScript when I want to
-ship something fun.**
+### [Daycap](https://github.com/GREEDnim/daycap) · `v0.1.0`
 
-</div>
+A calm, native Android screen-time blocker for personal use: per-app daily limits, quiet-hour schedules, strict mode, and an immediate full-screen block. Built with Kotlin and Jetpack Compose, with no network permission and no polling loop.
+
+[Source](https://github.com/GREEDnim/daycap) · [Download APK](https://github.com/GREEDnim/daycap/releases/tag/v0.1.0) · [Design system](https://github.com/GREEDnim/daycap/blob/main/DESIGN.md)
 
 ---
 
-### What I'm building
+## What I'm building
 
 | Project | What it is |
 | :-- | :-- |
 | [**rate-limiter-lab**](https://github.com/GREEDnim/rate-limiter-lab) | A Java 21 + JUnit 5 lab where every rate limiting algorithm — fixed window through GCRA — is its own problem, with acceptance tests as the spec. |
+| [**design-patterns-lab**](https://github.com/GREEDnim/design-patterns-lab) | A Java 21 + JUnit 5 study repo for the 23 Gang-of-Four design patterns, with a write-up, reference implementation, production notes, and tests for each. |
 | [**linkedin-system**](https://github.com/GREEDnim/linkedin-system) | Six Spring Boot services wired together with Kafka, Redis timelines, Elasticsearch indexing, and a gateway that owns auth. |
 | [**packmen**](https://packmen.io/) | A real-time multiplayer maze chase, playable in the browser by 1–8 players. Source is private; the game isn't. |
 
-### Things I reach for
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Things I reach for
 
-<sub>Older side quests still live here too — a chess game, an Etch-A-Sketch, some MERN apps, and a pile
-of algorithm practice from years past. Ask me about rate limiting, event-driven design, or why Pac-Man
-still holds up.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-dark.svg" alt="Backend: Java, Spring Boot, Apache Kafka, Redis, Elasticsearch. Mobile: Kotlin, Jetpack Compose, Android. Web: TypeScript, React, Node.js. Tools: Git, Maven, JUnit 5." width="100%">
+</picture>
+
+---
+
+<sub>Older side quests still live here too — a chess game, an Etch-A-Sketch, some MERN apps, and a pile of algorithm practice from years past. Ask me about rate limiting, event-driven design, Android, or why Pac-Man still holds up.</sub>
